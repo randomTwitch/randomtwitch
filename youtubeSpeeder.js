@@ -9,7 +9,7 @@
 // @grant        none
 // ==/UserScript==
 
-window.addEventListener('focus', handler, true);
+document.addEventListener('focus', handler, true);
 //const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 //(async function() {
     //'use strict';
