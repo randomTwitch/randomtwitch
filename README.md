@@ -1,16 +1,41 @@
-## Hi there 👋
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A brief description of your page for search engines.">
+  <title>Page Title</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-<!--
-**randomTwitch/randomtwitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <header>
+    <nav>
+      <a href="/">Brand</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-Here are some ideas to get you started:
+  <main>
+    <section id="hero">
+      <h1>Main Page Heading</h1>
+      <p>Your introductory paragraph goes here.</p>
+    </section>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    <section id="about">
+      <h2>About Section</h2>
+      <p>Content for your secondary section.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Your Name or Company. All rights reserved.</p>
+  </footer>
+
+  <script src="viaJs.js"></script>
+</body>
+</html>
