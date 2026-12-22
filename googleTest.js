@@ -24,7 +24,7 @@
     del.appendChild(pel);
     const bel = document.body; //bel.style.position = "relative"; bel.style.zIndex = "0";
     bel.appendChild(del); bel.prepend(del);
-    // del.style.transform = "translate(50px, 100px)";
+    del.style.transform = "translate(50px, 100px)";
     // document.body.appendChild(del);
     // bel2.appendChild(del); bel2.prepend(del);
     alert(bel.innerText);
