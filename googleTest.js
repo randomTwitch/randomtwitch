@@ -21,7 +21,7 @@
     const del = document.createElement("div"); del.style.zIndex = "1";
     const pel = document.createElement("p"); pel.innerText = "test"; pel.className = "pStyle"; pel.id = "pid";
     del.appendChild(pel);
-    const bel = document.body; bel.appendChild(del); bel.prepend(del);
+    const bel = document.body; bel.appendChild(del); bel.prepend(del); bel.style.zIndex = "0";
     // document.body.appendChild(del);
     // bel2.appendChild(del); bel2.prepend(del);
     alert(bel.innerText);
