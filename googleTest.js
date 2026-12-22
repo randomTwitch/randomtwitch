@@ -22,7 +22,7 @@
     const pel = document.createElement("p"); pel.innerText = "test"; pel.className = "pStyle"; pel.id = "pid";
     del.appendChild(pel);
     const bel = document.body; bel.appendChild(del); bel.prepend(del); bel.style.position = "relative"; bel.style.zIndex = "0";
-    del.style.transform = "translate(50px, 100px)";
+    //del.style.transform = "translate(50px, 100px)";
     // document.body.appendChild(del);
     // bel2.appendChild(del); bel2.prepend(del);
     alert(bel.innerText);
